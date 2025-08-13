@@ -1,0 +1,10 @@
+{
+  "name": "mini-fullstack-app",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "concurrently -n FRONTEND,BACKEND -c blue,green \"npm run dev --prefix frontend\" \"python -m uvicorn backend.main:app --reload\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.0"
+  }
+}
