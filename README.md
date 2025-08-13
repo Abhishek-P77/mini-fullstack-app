@@ -1,45 +1,80 @@
 # Mini Fullstack App
 
-A simple fullstack application built using **Node.js**, **Express**, and **React** to demonstrate a connected backend and frontend setup.
+![Node.js](https://img.shields.io/badge/Node.js-18.x-green?logo=node.js)
+![React](https://img.shields.io/badge/React-18-blue?logo=react)
+![FastAPI](https://img.shields.io/badge/FastAPI-Backend-teal?logo=fastapi)
+![License](https://img.shields.io/badge/License-MIT-yellow.svg)
 
-## 📌 Features
-- **Backend API** with Express
-- **Frontend UI** with React
-- API and UI connected seamlessly
-- Easy local development with a single command
-- Modular project structure
+A **full-stack web application** built with **React (Vite)** on the frontend and **FastAPI** on the backend.  
+It runs both servers together with a single command for a smooth development experience.
 
-## 🛠️ Tech Stack
-**Frontend:** React, JavaScript, CSS  
-**Backend:** Node.js, Express  
-**Package Manager:** npm  
+---
 
-## 🚀 Getting Started
+## 🚀 Features
+- **Frontend**: React + Vite
+- **Backend**: FastAPI
+- **Concurrent Dev Server**: Run both frontend & backend with one command
+- **Hot Reloading** for quick changes
 
-### 1️⃣ Clone the repository
+---
+
+## 📂 Project Structure
+mini-fullstack-app/
+│
+├── backend/ # FastAPI backend
+│ ├── main.py
+│ └── ...
+│
+├── frontend/ # React frontend
+│ ├── src/
+│ └── ...
+│
+├── package.json # Main project dependencies
+├── README.md # Project documentation
+└── ...
+
+yaml
+Copy code
+
+---
+
+## ⚡ Installation & Setup
+
+### 1. Clone the Repository
 ```bash
-git clone https://github.com/Abhishek-P77/mini-fullstack-app.git
+git clone <your-repo-url>
 cd mini-fullstack-app
-2️⃣ Install dependencies
+2. Install Dependencies
+For Backend:
+
 bash
 Copy code
+pip install -r requirements.txt
+For Frontend:
+
+bash
+Copy code
+cd frontend
 npm install
-3️⃣ Run the app
+cd ..
+3. Run the App
+From the root folder:
+
 bash
 Copy code
 npm run dev
-This will start both backend and frontend together.
 
-📂 Project Structure
-bash
+Frontend will be available at:
+
+arduino
 Copy code
-mini-fullstack-app/
-│── backend/          # Express backend
-│── frontend/         # React frontend
-│── package.json      # Dependencies and scripts
-│── README.md         # Project documentation
-📸 Screenshots
-Add screenshots of your app here for better visual appeal.
+http://localhost:5173
+
+Backend will be available at:
+
+arduino
+Copy code
+http://localhost:8000
 
 📜 License
 This project is licensed under the MIT License.
